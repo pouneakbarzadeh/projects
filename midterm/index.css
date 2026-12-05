@@ -6,50 +6,38 @@
   --white: #ffffff;
   --black: #000000;
   --dark: #181818;
-
   --gray-100: #e9e9e9;
   --gray-200: #c5c2ca;
-
   --yellow-100: #fdde67;
-
   --green-200: #3b5f47;
   --green-300: #3a5e46;
   --green-400: #2a4032;
   --green-600: #1b2d22;
-
   --brand: var(--green-200);
   --brand-dark: var(--green-300);
   --brand-darker: var(--green-400);
   --circle: var(--green-600);
-  --color-bg-accent: var(--yellow-100);
-  --color-bg-primary: var(--white);
-  --color-bg-secondary: var(--gray-100);
-  --color-bg-tertiary: var(--gray-200);
-  --color-bg-dark: var(--dark);
-
-  --color-text-primary: var(--white);
-  --color-text-secondary: var(--black);
-
+  --btns: var(--yellow-100);
+  --p: var(--white);
+  --2: var(--gray-100);
+  --tertiary: var(--gray-200);
+  --dark: var(--dark);
+  --textp: var(--white);
+  --text2: var(--black);
   --btnp: var(--yellow-100);
   --btn2: var(--dark);
-
   --size: 1320px;
   --padding: 15px;
+  font-family: "Lato", sans-serif;
 }
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   margin: 0;
   padding: 0;
   font-family: "Lato", sans-serif;
   overflow-x: hidden;
+}
+html {
+  scroll-behavior: smooth;
 }
 
 img {
@@ -58,7 +46,7 @@ img {
 
 .container {
   width: 100%;
-  max-width: var(--size size);
+  max-width: var(--size);
   margin: 0 auto;
   padding: 0 var(--padding);
 }
@@ -68,14 +56,14 @@ img {
   font-weight: 400;
   font-size: 32px;
   line-height: 1;
-  color: var(--color-text-secondary);
+  color: var(--text2);
 }
 
 .head {
   display: none;
 }
 
-/* HERO */
+/* hero */
 
 .hero {
   padding-top: 27px;
@@ -87,7 +75,7 @@ img {
   display: block;
 }
 
-.hero-off-right {
+.hero-right {
   display: none;
 }
 
@@ -102,7 +90,7 @@ img {
   font-weight: 400;
   font-style: italic;
   font-size: 30px;
-  color: var(--color-text-primary);
+  color: var(--textp);
   opacity: 0.3;
 }
 
@@ -111,18 +99,18 @@ img {
   font-weight: 900;
   font-size: 60px;
   line-height: 50px;
-  color: var(--color-text-primary);
+  color: var(--textp);
 }
 
 .autumn-off {
   margin: 0;
   font-weight: 400;
   font-size: 18px;
-  color: var(--color-text-primary);
+  color: var(--textp);
   opacity: 0.8;
 }
 
-.collection-btn {
+.collection-b {
   width: 180px;
   min-height: 49px;
   display: inline-flex;
@@ -135,7 +123,7 @@ img {
   background-color: var(--btnp);
   font-weight: 400;
   font-size: 14px;
-  color: var(--color-text-secondary);
+  color: var(--text2);
   cursor: pointer;
   text-decoration: none;
   z-index: 2;
@@ -169,7 +157,7 @@ img {
   height: 14px;
   display: block;
   border-radius: 50%;
-  background-color: var(--color-bg-primary);
+  background-color: var(--p);
   opacity: 0.2;
   cursor: pointer;
 }
@@ -219,10 +207,10 @@ img {
   z-index: 1;
 }
 
-/* BRANDS */
+/* brands  */
 
 .brands {
-  background-color: var(--color-bg-dark);
+  background-color: var(--dark);
 }
 
 .brands-list {
@@ -241,11 +229,11 @@ img {
   object-fit: contain;
 }
 
-/* NEW COLLECTION */
+/* new collection  */
 
 .new-collection {
   padding: 32px 0;
-  background-color: var(--color-bg-primary);
+  background-color: var(--p);
 }
 
 .new-collection-list {
@@ -271,8 +259,8 @@ img {
   font-weight: 400;
   font-size: 14px;
   border-radius: 6px;
-  color: var(--color-text-primary);
-  background-color: var(--color-bg-dark);
+  color: var(--textp);
+  background-color: var(--dark);
   position: absolute;
   bottom: 0;
   right: 0;
@@ -281,7 +269,7 @@ img {
 .man-jacket-collection-item {
   padding: 18px 18px 0;
   border-radius: 24px;
-  background-color: var(--color-bg-tertiary);
+  background-color: var(--tertiary);
   position: relative;
   overflow: hidden;
 }
@@ -303,7 +291,7 @@ img {
 .man-sunglasses-collection-item {
   padding: 29.75px 18px 0;
   border-radius: 24px;
-  background-color: var(--color-bg-accent);
+  background-color: var(--btns);
   position: relative;
   overflow: hidden;
 }
@@ -330,7 +318,7 @@ img {
   font-weight: 700;
   font-size: 24px;
   line-height: 1;
-  color: var(--color-text-secondary);
+  color: var(--text2);
 }
 
 .sunglasses-content {
@@ -341,11 +329,11 @@ img {
   left: 173px;
 }
 
-/* BEST SELLERS */
+/* best sellers */
 
 .best-sellers {
   padding: 32px 0;
-  background-color: var(--color-bg-secondary);
+  background-color: var(--2);
 }
 
 .none-container {
@@ -380,11 +368,11 @@ img {
   margin-right: 15px;
 }
 
-.best-sellers-top {
+.best-sellers-up {
   min-height: 220px;
   padding: 31.32px 30px 40.32px;
   border-radius: 24px;
-  background-color: var(--color-bg-primary);
+  background-color: var(--p);
   position: relative;
   display: flex;
   justify-content: center;
@@ -423,7 +411,7 @@ img {
   font-family: "Roboto", sans-serif;
   font-weight: 500;
   font-size: 16px;
-  color: var(--color-text-secondary);
+  color: var(--text2);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -434,7 +422,7 @@ img {
   font-family: "Roboto", sans-serif;
   font-weight: 300;
   font-size: 14px;
-  color: var(--color-text-secondary);
+  color: var(--text2);
   opacity: 0.6;
 }
 
@@ -447,7 +435,7 @@ img {
   display: block;
   border: none;
   border-radius: 6px;
-  background-color: var(--color-bg-accent);
+  background-color: var(--btns);
   cursor: pointer;
 }
 
@@ -469,7 +457,7 @@ img {
   font-weight: 300;
   font-size: 12px;
   line-height: 1;
-  color: var(--color-text-primary);
+  color: var(--textp);
 }
 
 .original-price {
@@ -479,7 +467,7 @@ img {
   font-weight: 300;
   font-size: 14px;
   text-decoration: line-through;
-  color: var(--color-text-secondary);
+  color: var(--text2);
   opacity: 0.2;
 }
 
@@ -505,13 +493,13 @@ img {
   position: relative;
 }
 
-.end-soon {
+.end {
   margin: 0 0 32px;
   display: block;
   font-weight: 700;
   font-size: 32px;
   line-height: 1;
-  color: var(--color-text-primary);
+  color: var(--textp);
   text-align: center;
 }
 
@@ -536,7 +524,7 @@ img {
   font-weight: 700;
   font-size: 24px;
   line-height: 32px;
-  color: var(--color-text-primary);
+  color: var(--textp);
   border-radius: 8px;
   background-color: rgb(24 24 24 / 25%);
 }
@@ -547,14 +535,14 @@ img {
   font-weight: 300;
   font-size: 12px;
   line-height: 1;
-  color: var(--color-text-primary);
+  color: var(--textp);
 }
 
 .countdown-media {
   display: none;
 }
 
-/* BOTTOM NAVIGATION */
+/* btn nav */
 
 .bottom-navigation-bar {
   position: sticky;
@@ -570,11 +558,11 @@ img {
   gap: 20px;
   align-items: center;
   justify-content: space-between;
-  background-color: var(--color-bg-accent);
+  background-color: var(--btns);
 }
 
 .bottom-navigation-link {
-  color: var(--color-bg-dark);
+  color: var(--dark);
 }
 
 /* DESKTOP */
@@ -616,7 +604,7 @@ img {
     font-weight: 900;
     font-size: 36px;
     line-height: 40px;
-    color: var(--color-text-primary);
+    color: var(--textp);
   }
 
   .top-navigation-list {
@@ -632,7 +620,7 @@ img {
 
   .top-nav-link {
     text-decoration: none;
-    color: var(--color-text-primary);
+    color: var(--textp);
     opacity: 0.3;
   }
 
@@ -646,7 +634,7 @@ img {
     padding: 12px;
     border: 0;
     border-radius: 20px;
-    background-color: var(--color-bg-accent);
+    background-color: var(--btns);
     cursor: pointer;
   }
 
@@ -681,7 +669,7 @@ img {
     font-size: 25px;
   }
 
-  .collection-btn {
+  .collection-b {
     margin-top: 25px;
   }
 
@@ -746,7 +734,7 @@ img {
     transform: none;
   }
 
-  .hero-off-right {
+  .hero-right {
     display: block;
     position: absolute;
     top: 79px;
@@ -754,21 +742,21 @@ img {
     z-index: 1;
   }
 
-  .off-price {
+  .discount-price {
     display: block;
     font-weight: 500;
     font-size: 36px;
-    color: var(--color-text-primary);
+    color: var(--textp);
   }
 
-  .off-percent {
+  .off {
     display: flex;
     margin: -16px 0 0 62.1px;
     padding: 15px;
     width: 56.7%;
     aspect-ratio: 1;
     border-radius: 50%;
-    background-color: var(--color-bg-accent);
+    background-color: var(--btns);
     font-family: "Roboto", sans-serif;
     font-weight: 700;
     font-size: 26px;
@@ -777,7 +765,7 @@ img {
     text-align: center;
   }
 
-  /* BRANDS */
+  /* brands  */
 
   .brands-list {
     padding: 30px 0;
@@ -807,7 +795,7 @@ img {
     width: 144.76px;
   }
 
-  /* NEW COLLECTION */
+  /* new collection  */
 
   .new-collection {
     padding: 70px 0;
@@ -866,7 +854,7 @@ img {
     margin: 24px;
   }
 
-  /* BEST SELLERS */
+  /* best sellers  */
 
   .best-sellers {
     padding: 70px 0;
@@ -891,7 +879,7 @@ img {
     margin-right: 0;
   }
 
-  .best-sellers-top {
+  .best-sellers-up {
     min-height: 347px;
     padding: 54.01px 40.63px 54.01px 48.88px;
   }
@@ -930,7 +918,7 @@ img {
     text-align: center;
     font-weight: 400;
     font-size: 14px;
-    color: var(--color-text-primary);
+    color: var(--textp);
   }
 
   .more-btn {
@@ -938,8 +926,8 @@ img {
     padding: 16px 40px;
     border: 0;
     border-radius: 6px;
-    background-color: var(--color-bg-dark);
-    color: var(--color-text-primary);
+    background-color: var(--dark);
+    color: var(--textp);
     cursor: pointer;
   }
 
@@ -966,7 +954,7 @@ img {
     padding: 78px 0;
     background: linear-gradient(
       to right,
-      var(--color-bg-accent) 32.46%,
+      var(--btns) 32.46%,
       var(--brand) 32.46%
     );
   }
@@ -993,7 +981,7 @@ img {
     font-weight: 700;
     font-size: 64px;
     line-height: 48px;
-    color: var(--color-text-secondary);
+    color: var(--text2);
   }
 
   .img-countdown {
@@ -1004,7 +992,7 @@ img {
     transform: scaleX(-1);
   }
 
-  .end-soon {
+  .end {
     margin-bottom: 93.47px;
     font-size: 64px;
     line-height: 48px;
@@ -1031,23 +1019,9 @@ img {
     font-size: 24px;
   }
 
-  /* BOTTOM NAVIGATION */
+  /* btn nav */
 
   .bottom-navigation-bar {
     display: none;
-  }
-}
-
-/* ANIMATION */
-
-@keyframes show {
-  0% {
-    opacity: 0;
-    transform: translateY(-6px);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0);
   }
 }
