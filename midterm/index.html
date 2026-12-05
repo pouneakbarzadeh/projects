@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Discover the latest fashion collections at Etalon. Shop jackets, clothing and accessories."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Roboto:wght@100;300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="index.css" />
+
+    <title>Etalon | Fashion Store</title>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="head">
+          <a href="#" title="Etalon" class="etalon">Etalon</a>
+
+          <nav aria-label="Main navigation">
+            <ul class="top-navigation-list">
+              <li class="top-navigation-item">
+                <a
+                  href="#"
+                  class="top-nav-link top-nav-link-on"
+                  aria-current="page"
+                  >Home</a
+                >
+              </li>
+              <li class="top-navigation-item">
+                <a href="#" class="top-nav-link">Store</a>
+              </li>
+              <li class="top-navigation-item">
+                <a href="#" class="top-nav-link">New</a>
+              </li>
+              <li class="top-navigation-item">
+                <a href="#" class="top-nav-link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <button type="button" class="header-btn" aria-label="Shopping cart">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              class="header-btn-icon"
+              aria-hidden="true"
+            >
+              <path
+                fill="#181818"
+                d="M15.142 2.718A2 2 0 0 0 13.607 2H2.828L2.8 1.766A2 2 0 0 0 .815 0H.667a.667.667 0 1 0 0 1.333h.148a.667.667 0 0 1 .662.589l.917 7.8a3.333 3.333 0 0 0 3.31 2.945h6.963a.667.667 0 0 0 0-1.334H5.705A2 2 0 0 1 3.825 10h7.946a3.33 3.33 0 0 0 3.281-2.742l.523-2.903a2 2 0 0 0-.433-1.637m-.875 1.4-.524 2.903a2 2 0 0 1-1.972 1.646H3.613l-.628-5.334h10.622a.667.667 0 0 1 .66.786M4.667 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666M11.333 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-wrapper">
+            <div class="hero-radio">
+              <input
+                type="radio"
+                name="hero-slider"
+                id="hero-slide-1"
+                checked
+              />
+              <input type="radio" name="hero-slider" id="hero-slide-2" />
+              <input type="radio" name="hero-slider" id="hero-slide-3" />
+            </div>
+
+            <div class="hero-text">
+              <span class="year">2026</span>
+              <h1 class="autumn">Autumn Jackets</h1>
+              <p class="autumn-off">Autumn Sale / Up to 50% OFF</p>
+
+              <a href="#" class="collection-btn">Open Collection</a>
+            </div>
+
+            <div class="hero-pic">
+              <div class="hero-img">
+                <div class="circle--2"></div>
+
+                <img
+                  src="images/men.png"
+                  alt="Man wearing a green jacket"
+                  class="green-jacket"
+                  fetchpriority="high"
+                />
+
+                <div class="circle--1"></div>
+              </div>
+
+              <div class="hero-off-right">
+                <span class="off-price">$299</span>
+                <span class="off-percent">40% OFF</span>
+              </div>
+            </div>
+
+            <div class="div-label">
+              <label
+                for="hero-slide-1"
+                class="hero-label slide-1"
+                aria-label="Slide 1"
+              ></label>
+              <label
+                for="hero-slide-2"
+                class="hero-label slide-2"
+                aria-label="Slide 2"
+              ></label>
+              <label
+                for="hero-slide-3"
+                class="hero-label slide-3"
+                aria-label="Slide 3"
+              ></label>
+            </div>
+
+            <div class="arrows">
+              <label
+                for="hero-slide-3"
+                class="arrow"
+                aria-label="Previous slide"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="36"
+                  height="36"
+                  viewBox="0 0 36 36"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="1"
+                    y="1"
+                    width="34"
+                    height="34"
+                    rx="17"
+                    stroke="#fff"
+                    stroke-width="2"
+                  />
+                  <path
+                    fill="#fff"
+                    d="M27.333 16.667H14l4.387-4.387a1.335 1.335 0 1 0-1.88-1.893l-5.72 5.733A2.67 2.67 0 0 0 10 18c.007.701.29 1.372.787 1.867l5.72 5.733a1.333 1.333 0 1 0 1.88-1.893L14 19.333h13.333a1.333 1.333 0 1 0 0-2.666"
+                  />
+                </svg>
+              </label>
+
+              <label
+                for="hero-slide-2"
+                class="arrow arrow-right"
+                aria-label="Next slide"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="36"
+                  height="36"
+                  viewBox="0 0 36 36"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="1"
+                    y="1"
+                    width="34"
+                    height="34"
+                    rx="17"
+                    stroke="#fff"
+                    stroke-width="2"
+                  />
+                  <path
+                    fill="#fff"
+                    d="M8.667 16.667H22l-4.387-4.387a1.335 1.335 0 1 1 1.88-1.893l5.72 5.733A2.67 2.67 0 0 1 26 18c-.007.701-.29 1.372-.787 1.867l-5.72 5.733a1.333 1.333 0 1 1-1.88-1.893L22 19.333H8.667a1.333 1.333 0 1 1 0-2.666"
+                  />
+                </svg>
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brands -->
+      <section class="brands">
+        <div class="container">
+          <ul class="brands-list">
+            <li>
+              <img
+                src="icons/Adidas-group-logo-fr.svg"
+                alt="Adidas"
+                class="adidas height-40"
+                width="41"
+                height="10"
+                loading="lazy"
+              />
+            </li>
+
+            <li>
+              <img
+                src="icons/Prada-Logo.svg"
+                alt="Prada"
+                class="prada height-40"
+                width="64"
+                height="10"
+                loading="lazy"
+              />
+            </li>
+
+            <li>
+              <img
+                src="icons/Logo_NIKE.svg"
+                alt="Nike"
+                class="nike height-40"
+                width="28"
+                height="10"
+                loading="lazy"
+              />
+            </li>
+
+            <li>
+              <img
+                src="icons/H&M-Logo.svg"
+                alt="H&M"
+                class="h-and-m height-40"
+                width="15"
+                height="10"
+                loading="lazy"
+              />
+            </li>
+
+            <li>
+              <img
+                src="icons/Gucci_Logo.svg"
+                alt="Gucci"
+                class="gucci height-40"
+                width="42"
+                height="10"
+                loading="lazy"
+              />
+            </li>
+
+            <li>
+              <img
+                src="icons/Blk_sports_logo.svg"
+                alt="BLK Sports"
+                class="blk height-40"
+                width="36"
+                height="10"
+                loading="lazy"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- New Collection -->
+      <section class="new-collection">
+        <div class="container">
+          <h2 class="section-headings">New Collection</h2>
+
+          <ul class="new-collection-list">
+            <li class="man-jacket-collection-item">
+              <h3 class="collection-headings">Men’s Jacket Collection</h3>
+
+              <div class="jacket-bottom">
+                <img
+                  src="images/men 1.png"
+                  alt="Man wearing a jean jacket"
+                  class="man-jacket-collection-img"
+                  loading="lazy"
+                />
+
+                <a href="#" class="discover-btn">Discover Now</a>
+              </div>
+            </li>
+
+            <li class="man-sunglasses-collection-item">
+              <div class="sunglasses-content">
+                <h3 class="collection-headings">Men’s Sunglasses Collection</h3>
+                <span class="man-sun-off">40% OFF</span>
+              </div>
+
+              <a href="#" class="discover-btn">Discover Now</a>
+
+              <div class="sunglasses-img">
+                <img
+                  src="images/men 2.png"
+                  alt="Man wearing sunglasses"
+                  class="man-sunglasses-collection-img"
+                  loading="lazy"
+                />
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Best Sellers -->
+      <section class="best-sellers">
+        <div class="container">
+          <h2 class="section-headings">Best Sellers</h2>
+        </div>
+
+        <div class="container none-container">
+          <input type="checkbox" id="more-input" class="checkbox" />
+
+          <ul class="best-sellers-list">
+            <!-- Product 1 -->
+            <li class="best-sellers-item">
+              <div class="best-sellers-top">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  class="like"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#181818"
+                    d="M17.5 1.917a6.4 6.4 0 0 0-5.5 3.3 6.4 6.4 0 0 0-5.5-3.3A6.8 6.8 0 0 0 0 8.967c0 4.547 4.786 9.513 8.8 12.88a4.974 4.974 0 0 0 6.4 0c4.014-3.367 8.8-8.333 8.8-12.88a6.8 6.8 0 0 0-6.5-7.05m-3.585 18.4a2.97 2.97 0 0 1-3.83 0C4.947 16.006 2 11.87 2 8.967a4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05 1 1 0 1 0 2 0 4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05c0 2.903-2.947 7.039-8.085 11.346z"
+                  />
+                </svg>
+
+                <img
+                  src="images/81fPKd-2AYL 1.png"
+                  alt="Fjallraven Backpack"
+                  class="best-sellers-img"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="best-sellers-text">
+                <div>
+                  <h3 class="best-sellers-heading">Fjallraven Backpack</h3>
+                  <span class="best-sellers-price">$109.95</span>
+                </div>
+
+                <button
+                  type="button"
+                  class="best-sellers-btn"
+                  aria-label="Add Fjallraven Backpack to cart"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    class="shopping"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="#181818"
+                      d="M15.142 2.718A2 2 0 0 0 13.607 2H2.828L2.8 1.766A2 2 0 0 0 .815 0H.667a.667.667 0 1 0 0 1.333h.148a.667.667 0 0 1 .662.589l.917 7.8a3.333 3.333 0 0 0 3.31 2.945h6.963a.667.667 0 0 0 0-1.334H5.705A2 2 0 0 1 3.825 10h7.946a3.33 3.33 0 0 0 3.281-2.742l.523-2.903a2 2 0 0 0-.433-1.637m-.875 1.4-.524 2.903a2 2 0 0 1-1.972 1.646H3.613l-.628-5.334h10.622a.667.667 0 0 1 .66.786M4.667 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666M11.333 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <!-- Product 2 -->
+            <li class="best-sellers-item">
+              <div class="best-sellers-top">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  class="like"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#181818"
+                    d="M17.5 1.917a6.4 6.4 0 0 0-5.5 3.3 6.4 6.4 0 0 0-5.5-3.3A6.8 6.8 0 0 0 0 8.967c0 4.547 4.786 9.513 8.8 12.88a4.974 4.974 0 0 0 6.4 0c4.014-3.367 8.8-8.333 8.8-12.88a6.8 6.8 0 0 0-6.5-7.05m-3.585 18.4a2.97 2.97 0 0 1-3.83 0C4.947 16.006 2 11.87 2 8.967a4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05 1 1 0 1 0 2 0 4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05c0 2.903-2.947 7.039-8.085 11.346z"
+                  />
+                </svg>
+
+                <img
+                  src="images/81fPKd-2AYL 1 (1).png"
+                  alt="Men's Cotton Jacket"
+                  class="best-sellers-img"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="best-sellers-text">
+                <div>
+                  <h3 class="best-sellers-heading">Mens Cotton Jacket</h3>
+                  <span class="best-sellers-price">$55.99</span>
+                </div>
+
+                <button
+                  type="button"
+                  class="best-sellers-btn"
+                  aria-label="Add Men's Cotton Jacket to cart"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    class="shopping"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="#181818"
+                      d="M15.142 2.718A2 2 0 0 0 13.607 2H2.828L2.8 1.766A2 2 0 0 0 .815 0H.667a.667.667 0 1 0 0 1.333h.148a.667.667 0 0 1 .662.589l.917 7.8a3.333 3.333 0 0 0 3.31 2.945h6.963a.667.667 0 0 0 0-1.334H5.705A2 2 0 0 1 3.825 10h7.946a3.33 3.33 0 0 0 3.281-2.742l.523-2.903a2 2 0 0 0-.433-1.637m-.875 1.4-.524 2.903a2 2 0 0 1-1.972 1.646H3.613l-.628-5.334h10.622a.667.667 0 0 1 .66.786M4.667 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666M11.333 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <!-- Product 3 -->
+            <li class="best-sellers-item">
+              <div class="best-sellers-top">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  class="like"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#181818"
+                    d="M17.5 1.917a6.4 6.4 0 0 0-5.5 3.3 6.4 6.4 0 0 0-5.5-3.3A6.8 6.8 0 0 0 0 8.967c0 4.547 4.786 9.513 8.8 12.88a4.974 4.974 0 0 0 6.4 0c4.014-3.367 8.8-8.333 8.8-12.88a6.8 6.8 0 0 0-6.5-7.05m-3.585 18.4a2.97 2.97 0 0 1-3.83 0C4.947 16.006 2 11.87 2 8.967a4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05 1 1 0 1 0 2 0 4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05c0 2.903-2.947 7.039-8.085 11.346z"
+                  />
+                </svg>
+
+                <img
+                  src="images/81fPKd-2AYL 1 (2).png"
+                  alt="Slim Fit T-Shirts"
+                  class="best-sellers-img"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="best-sellers-text">
+                <div>
+                  <h3 class="best-sellers-heading">Slim Fit T-Shirts</h3>
+                  <span class="best-sellers-price">$22.30</span>
+                </div>
+
+                <button
+                  type="button"
+                  class="best-sellers-btn"
+                  aria-label="Add Slim Fit T-Shirts to cart"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    class="shopping"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="#181818"
+                      d="M15.142 2.718A2 2 0 0 0 13.607 2H2.828L2.8 1.766A2 2 0 0 0 .815 0H.667a.667.667 0 1 0 0 1.333h.148a.667.667 0 0 1 .662.589l.917 7.8a3.333 3.333 0 0 0 3.31 2.945h6.963a.667.667 0 0 0 0-1.334H5.705A2 2 0 0 1 3.825 10h7.946a3.33 3.33 0 0 0 3.281-2.742l.523-2.903a2 2 0 0 0-.433-1.637m-.875 1.4-.524 2.903a2 2 0 0 1-1.972 1.646H3.613l-.628-5.334h10.622a.667.667 0 0 1 .66.786M4.667 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666M11.333 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <!-- Product 4 -->
+            <li class="best-sellers-item">
+              <div class="best-sellers-top">
+                <div class="off">
+                  <span class="off-text">-30%</span>
+                </div>
+
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  class="like"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="#181818"
+                    d="M17.5 1.917a6.4 6.4 0 0 0-5.5 3.3 6.4 6.4 0 0 0-5.5-3.3A6.8 6.8 0 0 0 0 8.967c0 4.547 4.786 9.513 8.8 12.88a4.974 4.974 0 0 0 6.4 0c4.014-3.367 8.8-8.333 8.8-12.88a6.8 6.8 0 0 0-6.5-7.05m-3.585 18.4a2.97 2.97 0 0 1-3.83 0C4.947 16.006 2 11.87 2 8.967a4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05 1 1 0 1 0 2 0 4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05c0 2.903-2.947 7.039-8.085 11.346z"
+                  />
+                </svg>
+
+                <img
+                  src="images/81fPKd-2AYL 1 (3).png"
+                  alt="Mens Casual Slim Fit"
+                  class="best-sellers-img"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="best-sellers-text">
+                <div>
+                  <h3 class="best-sellers-heading">Mens Casual Slim Fit</h3>
+                  <span class="original-price">$15.99</span>
+                  <span class="best-sellers-price">$11.25</span>
+                </div>
+
+                <button
+                  type="button"
+                  class="best-sellers-btn"
+                  aria-label="Add Mens Casual Slim Fit to cart"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    class="shopping"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="#181818"
+                      d="M15.142 2.718A2 2 0 0 0 13.607 2H2.828L2.8 1.766A2 2 0 0 0 .815 0H.667a.667.667 0 1 0 0 1.333h.148a.667.667 0 0 1 .662.589l.917 7.8a3.333 3.333 0 0 0 3.31 2.945h6.963a.667.667 0 0 0 0-1.334H5.705A2 2 0 0 1 3.825 10h7.946a3.33 3.33 0 0 0 3.281-2.742l.523-2.903a2 2 0 0 0-.433-1.637m-.875 1.4-.524 2.903a2 2 0 0 1-1.972 1.646H3.613l-.628-5.334h10.622a.667.667 0 0 1 .66.786M4.667 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666M11.333 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </li>
+
+            <!-- Product 5 -->
+
+            <!-- Product 5 -->
+            <li class="best-sellers-item more">
+              <div class="best-sellers-top">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  class="like"
+                >
+                  <g clip-path="url(#a)">
+                    <path
+                      fill="#181818"
+                      d="M17.5 1.917a6.4 6.4 0 0 0-5.5 3.3 6.4 6.4 0 0 0-5.5-3.3A6.8 6.8 0 0 0 0 8.967c0 4.547 4.786 9.513 8.8 12.88a4.974 4.974 0 0 0 6.4 0c4.014-3.367 8.8-8.333 8.8-12.88a6.8 6.8 0 0 0-6.5-7.05m-3.585 18.4a2.97 2.97 0 0 1-3.83 0C4.947 16.006 2 11.87 2 8.967a4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05 1 1 0 1 0 2 0 4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05c0 2.903-2.947 7.039-8.085 11.346z"
+                    />
+                  </g>
+                </svg>
+                <img
+                  src="images/81fPKd-2AYL 1 (1).png"
+                  alt="Mens Cotton Jacket"
+                  class="best-sellers-img"
+                />
+              </div>
+              <div class="best-sellers-text">
+                <div class="best-sellers-info">
+                  <h3 class="best-sellers-heading">Mens Cotton Jacket</h3>
+                  <span class="original-price">$55.99</span>
+                </div>
+                <button type="button" class="best-sellers-btn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    class="shopping"
+                  >
+                    <g fill="#181818" clip-path="url(#a)">
+                      <path
+                        d="M15.142 2.718A2 2 0 0 0 13.607 2H2.828L2.8 1.766A2 2 0 0 0 .815 0H.667a.667.667 0 1 0 0 1.333h.148a.667.667 0 0 1 .662.589l.917 7.8a3.333 3.333 0 0 0 3.31 2.945h6.963a.667.667 0 0 0 0-1.334H5.705A2 2 0 0 1 3.825 10h7.946a3.33 3.33 0 0 0 3.281-2.742l.523-2.903a2 2 0 0 0-.433-1.637m-.875 1.4-.524 2.903a2 2 0 0 1-1.972 1.646H3.613l-.628-5.334h10.622a.667.667 0 0 1 .66.786M4.667 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666M11.333 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666"
+                      />
+                    </g>
+                  </svg>
+                </button>
+              </div>
+            </li>
+            <li class="best-sellers-item more">
+              <div class="best-sellers-top">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  class="like"
+                >
+                  <g clip-path="url(#a)">
+                    <path
+                      fill="#181818"
+                      d="M17.5 1.917a6.4 6.4 0 0 0-5.5 3.3 6.4 6.4 0 0 0-5.5-3.3A6.8 6.8 0 0 0 0 8.967c0 4.547 4.786 9.513 8.8 12.88a4.974 4.974 0 0 0 6.4 0c4.014-3.367 8.8-8.333 8.8-12.88a6.8 6.8 0 0 0-6.5-7.05m-3.585 18.4a2.97 2.97 0 0 1-3.83 0C4.947 16.006 2 11.87 2 8.967a4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05 1 1 0 1 0 2 0 4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05c0 2.903-2.947 7.039-8.085 11.346z"
+                    />
+                  </g>
+                </svg>
+                <img
+                  src="images/81fPKd-2AYL 1 (1).png"
+                  alt="Mens Cotton Jacket"
+                  class="best-sellers-img"
+                />
+              </div>
+              <div class="best-sellers-text">
+                <div class="best-sellers-info">
+                  <h3 class="best-sellers-heading">Mens Cotton Jacket</h3>
+                  <span class="original-price">$55.99</span>
+                </div>
+                <button type="button" class="best-sellers-btn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    class="shopping"
+                  >
+                    <g fill="#181818" clip-path="url(#a)">
+                      <path
+                        d="M15.142 2.718A2 2 0 0 0 13.607 2H2.828L2.8 1.766A2 2 0 0 0 .815 0H.667a.667.667 0 1 0 0 1.333h.148a.667.667 0 0 1 .662.589l.917 7.8a3.333 3.333 0 0 0 3.31 2.945h6.963a.667.667 0 0 0 0-1.334H5.705A2 2 0 0 1 3.825 10h7.946a3.33 3.33 0 0 0 3.281-2.742l.523-2.903a2 2 0 0 0-.433-1.637m-.875 1.4-.524 2.903a2 2 0 0 1-1.972 1.646H3.613l-.628-5.334h10.622a.667.667 0 0 1 .66.786M4.667 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666M11.333 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666"
+                      />
+                    </g>
+                  </svg>
+                </button>
+              </div>
+            </li>
+            <li class="best-sellers-item more">
+              <div class="best-sellers-top">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  class="like"
+                >
+                  <g clip-path="url(#a)">
+                    <path
+                      fill="#181818"
+                      d="M17.5 1.917a6.4 6.4 0 0 0-5.5 3.3 6.4 6.4 0 0 0-5.5-3.3A6.8 6.8 0 0 0 0 8.967c0 4.547 4.786 9.513 8.8 12.88a4.974 4.974 0 0 0 6.4 0c4.014-3.367 8.8-8.333 8.8-12.88a6.8 6.8 0 0 0-6.5-7.05m-3.585 18.4a2.97 2.97 0 0 1-3.83 0C4.947 16.006 2 11.87 2 8.967a4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05 1 1 0 1 0 2 0 4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05c0 2.903-2.947 7.039-8.085 11.346z"
+                    />
+                  </g>
+                </svg>
+                <img
+                  src="images/81fPKd-2AYL 1 (1).png"
+                  alt="Mens Cotton Jacket"
+                  class="best-sellers-img"
+                />
+              </div>
+              <div class="best-sellers-text">
+                <div class="best-sellers-info">
+                  <h3 class="best-sellers-heading">Mens Cotton Jacket</h3>
+                  <span class="original-price">$55.99</span>
+                </div>
+                <button type="button" class="best-sellers-btn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    class="shopping"
+                  >
+                    <g fill="#181818" clip-path="url(#a)">
+                      <path
+                        d="M15.142 2.718A2 2 0 0 0 13.607 2H2.828L2.8 1.766A2 2 0 0 0 .815 0H.667a.667.667 0 1 0 0 1.333h.148a.667.667 0 0 1 .662.589l.917 7.8a3.333 3.333 0 0 0 3.31 2.945h6.963a.667.667 0 0 0 0-1.334H5.705A2 2 0 0 1 3.825 10h7.946a3.33 3.33 0 0 0 3.281-2.742l.523-2.903a2 2 0 0 0-.433-1.637m-.875 1.4-.524 2.903a2 2 0 0 1-1.972 1.646H3.613l-.628-5.334h10.622a.667.667 0 0 1 .66.786M4.667 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666M11.333 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666"
+                      />
+                    </g>
+                  </svg>
+                </button>
+              </div>
+            </li>
+            <li class="best-sellers-item more">
+              <div class="best-sellers-top">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  class="like"
+                >
+                  <g clip-path="url(#a)">
+                    <path
+                      fill="#181818"
+                      d="M17.5 1.917a6.4 6.4 0 0 0-5.5 3.3 6.4 6.4 0 0 0-5.5-3.3A6.8 6.8 0 0 0 0 8.967c0 4.547 4.786 9.513 8.8 12.88a4.974 4.974 0 0 0 6.4 0c4.014-3.367 8.8-8.333 8.8-12.88a6.8 6.8 0 0 0-6.5-7.05m-3.585 18.4a2.97 2.97 0 0 1-3.83 0C4.947 16.006 2 11.87 2 8.967a4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05 1 1 0 1 0 2 0 4.8 4.8 0 0 1 4.5-5.05 4.8 4.8 0 0 1 4.5 5.05c0 2.903-2.947 7.039-8.085 11.346z"
+                    />
+                  </g>
+                </svg>
+                <img
+                  src="images/81fPKd-2AYL 1 (1).png"
+                  alt="Mens Cotton Jacket"
+                  class="best-sellers-img"
+                />
+              </div>
+              <div class="best-sellers-text">
+                <div class="best-sellers-info">
+                  <h3 class="best-sellers-heading">Mens Cotton Jacket</h3>
+                  <span class="original-price">$55.99</span>
+                </div>
+                <button type="button" class="best-sellers-btn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="none"
+                    class="shopping"
+                  >
+                    <g fill="#181818" clip-path="url(#a)">
+                      <path
+                        d="M15.142 2.718A2 2 0 0 0 13.607 2H2.828L2.8 1.766A2 2 0 0 0 .815 0H.667a.667.667 0 1 0 0 1.333h.148a.667.667 0 0 1 .662.589l.917 7.8a3.333 3.333 0 0 0 3.31 2.945h6.963a.667.667 0 0 0 0-1.334H5.705A2 2 0 0 1 3.825 10h7.946a3.33 3.33 0 0 0 3.281-2.742l.523-2.903a2 2 0 0 0-.433-1.637m-.875 1.4-.524 2.903a2 2 0 0 1-1.972 1.646H3.613l-.628-5.334h10.622a.667.667 0 0 1 .66.786M4.667 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666M11.333 16a1.333 1.333 0 1 0 0-2.666 1.333 1.333 0 0 0 0 2.666"
+                      />
+                    </g>
+                  </svg>
+                </button>
+              </div>
+            </li>
+          </ul>
+
+          <div class="more-wrapper">
+            <label for="more-input" class="more-btn">
+              <span class="text-more">Load More Products</span>
+              <span class="text-less">Show Less</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Countdown -->
+      <section class="countdown">
+        <div class="container">
+          <div class="countdown-wrapper">
+            <div class="countdown-text">
+              <span class="end-soon">Sale ends soon</span>
+
+              <ol class="countdown-list">
+                <li class="countdown-item">
+                  <span class="countdown-number">3</span>
+                  <span class="countdown-label">Days</span>
+                </li>
+
+                <li class="countdown-item">
+                  <span class="countdown-number">23</span>
+                  <span class="countdown-label">Hours</span>
+                </li>
+
+                <li class="countdown-item">
+                  <span class="countdown-number">15</span>
+                  <span class="countdown-label">Minutes</span>
+                </li>
+
+                <li class="countdown-item">
+                  <span class="countdown-number">33</span>
+                  <span class="countdown-label">Seconds</span>
+                </li>
+              </ol>
+            </div>
+
+            <div class="countdown-media">
+              <span class="off-countdown">70% OFF</span>
+
+              <img
+                src="images/shoes.png"
+                alt="Brown shoes"
+                class="img-countdown"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Navigation -->
+      <nav class="bottom-navigation-bar" aria-label="Mobile navigation">
+        <ul class="bottom-navigation-list">
+          <li>
+            <a
+              href="#"
+              class="bottom-navigation-link"
+              title="Call"
+              aria-label="Call"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12.9609 1.0001C12.9609 0.734885 13.0663 0.480531 13.2538 0.292995C13.4413 0.105458 13.6957 0.000101607 13.9609 0.000101607C16.6122 0.0030132 19.154 1.05752 21.0287 2.93225C22.9035 4.80698 23.958 7.34883 23.9609 10.0001C23.9609 10.2653 23.8555 10.5197 23.668 10.7072C23.4805 10.8947 23.2261 11.0001 22.9609 11.0001C22.6957 11.0001 22.4413 10.8947 22.2538 10.7072C22.0663 10.5197 21.9609 10.2653 21.9609 10.0001C21.9585 7.8791 21.1149 5.84565 19.6151 4.34588C18.1153 2.8461 16.0819 2.00248 13.9609 2.0001C13.6957 2.0001 13.4413 1.89474 13.2538 1.70721C13.0663 1.51967 12.9609 1.26532 12.9609 1.0001V1.0001ZM13.9609 6.0001C15.0218 6.0001 16.0392 6.42153 16.7893 7.17168C17.5395 7.92182 17.9609 8.93924 17.9609 10.0001C17.9609 10.2653 18.0663 10.5197 18.2538 10.7072C18.4413 10.8947 18.6957 11.0001 18.9609 11.0001C19.2261 11.0001 19.4805 10.8947 19.668 10.7072C19.8555 10.5197 19.9609 10.2653 19.9609 10.0001C19.9593 8.40929 19.3267 6.88409 18.2018 5.75922C17.0769 4.63434 15.5517 4.00169 13.9609 4.0001C13.6957 4.0001 13.4413 4.10546 13.2538 4.293C13.0663 4.48053 12.9609 4.73489 12.9609 5.0001C12.9609 5.26532 13.0663 5.51967 13.2538 5.70721C13.4413 5.89475 13.6957 6.0001 13.9609 6.0001V6.0001ZM23.0539 16.7391C23.6334 17.3202 23.9588 18.1074 23.9588 18.9281C23.9588 19.7488 23.6334 20.536 23.0539 21.1171L22.1439 22.1661C13.9539 30.0071 -5.97607 10.0821 1.74392 1.8661L2.89392 0.866102C3.47569 0.302779 4.25585 -0.00884932 5.06562 -0.00136355C5.87539 0.00612221 6.64966 0.33212 7.22091 0.906102C7.25191 0.937102 9.10491 3.3441 9.10491 3.3441C9.65474 3.92173 9.96082 4.68903 9.95951 5.48651C9.95821 6.28398 9.64963 7.05028 9.09791 7.6261L7.93991 9.0821C8.58076 10.6392 9.52297 12.0543 10.7124 13.2462C11.9019 14.438 13.3151 15.3831 14.8709 16.0271L16.3359 14.8621C16.9118 14.3108 17.678 14.0026 18.4752 14.0015C19.2724 14.0004 20.0394 14.3064 20.6169 14.8561C20.6169 14.8561 23.0229 16.7081 23.0539 16.7391ZM21.6779 18.1931C21.6779 18.1931 19.2849 16.3521 19.2539 16.3211C19.0479 16.1168 18.7695 16.0022 18.4794 16.0022C18.1893 16.0022 17.9109 16.1168 17.7049 16.3211C17.6779 16.3491 15.6609 17.9561 15.6609 17.9561C15.525 18.0643 15.3632 18.1352 15.1916 18.1619C15.0199 18.1885 14.8442 18.17 14.6819 18.1081C12.6664 17.3577 10.8356 16.1828 9.31375 14.6632C7.79185 13.1435 6.61432 11.3145 5.86092 9.3001C5.79411 9.13556 5.77234 8.95619 5.79782 8.78044C5.8233 8.60469 5.89513 8.4389 6.00592 8.3001C6.00592 8.3001 7.61291 6.2821 7.63991 6.2561C7.84418 6.05009 7.95879 5.77172 7.95879 5.4816C7.95879 5.19149 7.84418 4.91312 7.63991 4.7071C7.60891 4.6771 5.76792 2.2821 5.76792 2.2821C5.55882 2.09461 5.28592 1.9942 5.00516 2.00145C4.72441 2.0087 4.45706 2.12306 4.25792 2.3211L3.10792 3.3211C-2.53407 10.1051 14.7369 26.4181 20.6819 20.8001L21.5929 19.7501C21.8064 19.5524 21.9346 19.2794 21.9505 18.9888C21.9663 18.6982 21.8686 18.4129 21.6779 18.1931V18.1931Z"
+                  fill="#181818"
+                  fill-opacity="0.8"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="bottom-navigation-link"
+              title="Badge"
+              aria-label="Badge"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  fill="#181818"
+                  fill-opacity=".8"
+                  d="M20 8a7.999 7.999 0 1 0-14 5.274V21.5a2.5 2.5 0 0 0 4.062 1.952L12 21.9l1.938 1.55A2.5 2.5 0 0 0 18 21.5v-8.226A7.96 7.96 0 0 0 20 8m-8-6a6 6 0 1 1-6 6 6.006 6.006 0 0 1 6-6m3.717 19.948a.49.49 0 0 1-.53-.06L12 19.337l-3.187 2.551A.5.5 0 0 1 8 21.5v-6.582a7.94 7.94 0 0 0 8 0V21.5a.49.49 0 0 1-.283.448"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="bottom-navigation-link"
+              title="Home"
+              aria-label="Home"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  fill="#181818"
+                  d="m23.121 9.069-7.585-7.586a5.01 5.01 0 0 0-7.072 0L.88 9.069A2.98 2.98 0 0 0 0 11.189v9.818a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3V11.19a2.98 2.98 0 0 0-.879-2.121m-8.12 12.938H9v-3.934a3 3 0 0 1 6 0zm7-1a1 1 0 0 1-1 1h-4v-3.934a5 5 0 0 0-10 0v3.934H3a1 1 0 0 1-1-1V11.19c0-.265.105-.52.292-.707L9.878 2.9a3.01 3.01 0 0 1 4.244 0l7.585 7.586c.186.187.291.44.293.704z"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="bottom-navigation-link"
+              title="Shop"
+              aria-label="Shop"
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M24 10.0001C24 9.92709 23.992 9.85431 23.976 9.78308L22.676 3.91508C22.4345 2.80132 21.8173 1.80447 20.9281 1.09167C20.0389 0.378865 18.9316 -0.00653638 17.792 8.38888e-05H6.208C5.06905 -0.00561641 3.96273 0.380206 3.07433 1.09293C2.18593 1.80565 1.5694 2.802 1.328 3.91508L0.0240014 9.78308C0.00800947 9.85431 -3.96599e-05 9.92709 1.3694e-06 10.0001V11.0001C-0.000805438 11.9737 0.354923 12.9139 1 13.6431V19.0001C1.00159 20.3257 1.52888 21.5965 2.46622 22.5339C3.40356 23.4712 4.67441 23.9985 6 24.0001H18C19.3256 23.9985 20.5964 23.4712 21.5338 22.5339C22.4711 21.5965 22.9984 20.3257 23 19.0001V13.6431C23.6451 12.9139 24.0008 11.9737 24 11.0001V10.0001ZM2 10.1091L3.28 4.34908C3.42504 3.68134 3.79502 3.08366 4.32801 2.65606C4.86101 2.22846 5.52469 1.99689 6.208 2.00008H7V5.00008C7 5.2653 7.10536 5.51965 7.2929 5.70719C7.48043 5.89473 7.73479 6.00008 8 6.00008C8.26522 6.00008 8.51957 5.89473 8.70711 5.70719C8.89464 5.51965 9 5.2653 9 5.00008V2.00008H15V5.00008C15 5.2653 15.1054 5.51965 15.2929 5.70719C15.4804 5.89473 15.7348 6.00008 16 6.00008C16.2652 6.00008 16.5196 5.89473 16.7071 5.70719C16.8946 5.51965 17 5.2653 17 5.00008V2.00008H17.792C18.4753 1.99689 19.139 2.22846 19.672 2.65606C20.205 3.08366 20.575 3.68134 20.72 4.34908L22 10.1091V11.0001C22 11.5305 21.7893 12.0392 21.4142 12.4143C21.0391 12.7894 20.5304 13.0001 20 13.0001H19C18.4696 13.0001 17.9609 12.7894 17.5858 12.4143C17.2107 12.0392 17 11.5305 17 11.0001C17 10.7349 16.8946 10.4805 16.7071 10.293C16.5196 10.1054 16.2652 10.0001 16 10.0001C15.7348 10.0001 15.4804 10.1054 15.2929 10.293C15.1054 10.4805 15 10.7349 15 11.0001C15 11.5305 14.7893 12.0392 14.4142 12.4143C14.0391 12.7894 13.5304 13.0001 13 13.0001H11C10.4696 13.0001 9.96086 12.7894 9.58579 12.4143C9.21072 12.0392 9 11.5305 9 11.0001C9 10.7349 8.89464 10.4805 8.70711 10.293C8.51957 10.1054 8.26522 10.0001 8 10.0001C7.73479 10.0001 7.48043 10.1054 7.2929 10.293C7.10536 10.4805 7 10.7349 7 11.0001C7 11.5305 6.78929 12.0392 6.41422 12.4143C6.03914 12.7894 5.53044 13.0001 5 13.0001H4C3.46957 13.0001 2.96086 12.7894 2.58579 12.4143C2.21072 12.0392 2 11.5305 2 11.0001V10.1091ZM18 22.0001H6C5.20435 22.0001 4.44129 21.684 3.87868 21.1214C3.31607 20.5588 3 19.7957 3 19.0001V14.8731C3.3266 14.9577 3.66263 15.0003 4 15.0001H5C5.56782 15.0004 6.12916 14.8795 6.64651 14.6455C7.16386 14.4115 7.6253 14.0697 8 13.6431C8.3747 14.0697 8.83615 14.4115 9.3535 14.6455C9.87085 14.8795 10.4322 15.0004 11 15.0001H13C13.5678 15.0004 14.1292 14.8795 14.6465 14.6455C15.1639 14.4115 15.6253 14.0697 16 13.6431C16.3747 14.0697 16.8361 15.0004 17.3535 14.6455C17.8708 14.4115 18.4322 15.0004 19 15.0001H20C20.3374 15.0003 20.6734 14.9577 21 14.8731V19.0001C21 19.7957 20.6839 20.5588 20.1213 21.1214C19.5587 21.684 18.7957 22.0001 18 22.0001Z"
+                  fill="#181818"
+                  fill-opacity="0.8"
+                />
+              </svg>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="bottom-navigation-link"
+              title="Shopping cart"
+              aria-label="Shopping cart"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  fill="#181818"
+                  fill-opacity=".8"
+                  d="M22.713 4.077A3 3 0 0 0 20.41 3H4.242L4.2 2.649A3 3 0 0 0 1.222 0H1a1 1 0 0 0 0 2h.222a1 1 0 0 1 .993.883l1.376 11.7A5 5 0 0 0 8.557 19H19a1 1 0 0 0 0-2H8.557a3 3 0 0 1-2.82-2h11.92a5 5 0 0 0 4.921-4.113l.785-4.354a3 3 0 0 0-.65-2.456M21.4 6.178l-.786 4.354A3 3 0 0 1 17.657 13H5.419l-.941-8H20.41a1 1 0 0 1 .99 1.178M7 24a2 2 0 1 0 0-4 2 2 0 0 0 0 4M17 24a2 2 0 1 0 0-4 2 2 0 0 0 0 4"
+                />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>
