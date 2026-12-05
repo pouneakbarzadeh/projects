@@ -260,7 +260,7 @@ img {
   font-size: 14px;
   border-radius: 6px;
   color: var(--textp);
-  background-color: var(--dark);
+  background-color: black;
   position: absolute;
   bottom: 0;
   right: 0;
@@ -926,7 +926,7 @@ img {
     padding: 16px 40px;
     border: 0;
     border-radius: 6px;
-    background-color: var(--dark);
+    background-color: black;
     color: var(--textp);
     cursor: pointer;
   }
