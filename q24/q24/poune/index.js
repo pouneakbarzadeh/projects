@@ -213,3 +213,30 @@ const productReviews = products.map((product) => ({
 }));
 
 console.log(productReviews);
+
+//part4
+
+//1
+const totalStockValue = products
+  .filter((product) => product.isAvailable === true)
+  .reduce((total, product) => {
+    return total + product.price * product.stock;
+  }, 0);
+
+console.log(totalStockValue);
+
+//2
+const totalReviews = products.reduce((total, product) => {
+  return total + product.reviews;
+}, 0);
+
+console.log(totalReviews);
+
+//3
+const totalRating = products.reduce((total, product) => {
+  return total + product.rating;
+}, 0);
+
+const averageRating = totalRating / products.length;
+
+console.log(averageRating);
