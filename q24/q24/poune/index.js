@@ -240,3 +240,54 @@ const totalRating = products.reduce((total, product) => {
 const averageRating = totalRating / products.length;
 
 console.log(averageRating);
+
+//part5
+
+//1
+const availableCount = products.filter((product) => {
+  return product.isAvailable === true;
+}).length;
+
+const unavailableCount = products.filter((product) => {
+  return product.isAvailable === false;
+}).length;
+
+console.log(availableCount);
+console.log(unavailableCount);
+
+//2
+const electronicsStock = products
+  .filter((product) => {
+    return product.category === "Electronics";
+  })
+  .reduce((total, product) => {
+    return total + product.stock;
+  }, 0);
+
+console.log(electronicsStock);
+
+//3
+const fashionProducts = products.filter((product) => {
+  return product.category === "Fashion";
+});
+
+const totalPrice = fashionProducts.reduce((total, product) => {
+  return total + product.price;
+}, 0);
+
+const averagePrice = totalPrice / fashionProducts.length;
+
+console.log(averagePrice);
+
+//4
+
+//5
+const mostReviewed = products.reduce((max, product) => {
+  if (product.reviews > max.reviews) {
+    return product;
+  }
+
+  return max;
+});
+
+console.log(mostReviewed);
