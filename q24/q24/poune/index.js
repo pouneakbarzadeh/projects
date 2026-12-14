@@ -188,3 +188,28 @@ console.log(hasZeroStock);
 const allProductsAbove10 = products.every((product) => product.price > 10);
 
 console.log(allProductsAbove10);
+
+//part3
+
+//1
+const discountedProducts = products.map((product) => {
+  return {
+    name: product.name,
+    price: product.price * 0.85,
+  };
+});
+
+//2
+const availableProducts = products
+  .filter((product) => product.isAvailable === true)
+  .map((product) => product.name);
+
+console.log(availableProducts);
+
+//3
+const productReviews = products.map((product) => ({
+  name: product.name,
+  reviews: product.reviews,
+}));
+
+console.log(productReviews);
